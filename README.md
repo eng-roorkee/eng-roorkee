@@ -10,8 +10,8 @@ I enjoy building backend applications with Python and working on data engineerin
 ## Education and experience
 
 - **BSc Software Engineering**, Ruaha Catholic University (RUCU), Tanzania.
-- **Software Engineering Field Placement, TTCL (Iringa)**, August to October 2025. Wrote SQL for operational reporting, automated recurring maintenance tasks with Python, and took part in design, testing, documentation, and deployment work.
-
+- **Software Engineering Field Placement, TTCL (Iringa)**, August to October 2025.
+  
 ## Skills
 
 **Used in my projects:** Python, FastAPI, SQLAlchemy, Alembic, JWT authentication, pytest, SQL, Docker and Docker Compose, Git, Apache Airflow, Apache Kafka, PySpark, dbt, Snowflake, AWS S3.

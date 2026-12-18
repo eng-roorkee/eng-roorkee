@@ -3,7 +3,9 @@
 **Junior Software Engineer** · Python backend · Data engineering
 Dar es Salaam, Tanzania
 
-I build Python backends and data pipelines, and I care about code that is tested, documented, and runs from a clean checkout.
+IHi, I'm Michael, a Software Engineering graduate.
+
+I enjoy building backend applications with Python and working on data engineering projects. Most of my work involves APIs, databases, data processing and experimenting with tools that help build reliable systems.
 
 ## Education and experience
 

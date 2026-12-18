@@ -7,7 +7,7 @@ I build Python backends and data pipelines, and I care about code that is tested
 
 ## Education and experience
 
-- **BSc Software Engineering**, Ruaha Catholic University (RUCU), Tanzania. GPA 3.6.
+- **BSc Software Engineering**, Ruaha Catholic University (RUCU), Tanzania.
 - **Software Engineering Field Placement, TTCL (Iringa)**, August to October 2025. Wrote SQL for operational reporting, automated recurring maintenance tasks with Python, and took part in design, testing, documentation, and deployment work.
 
 ## Skills
